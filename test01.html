@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё хобби</title>
+    <style>
+        @media (min-width:150px) {
+
+            .card-container {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .card {
+                max-width: 400px;
+            }
+
+            img {
+                float: left;
+                display: block;
+                height: 150px;
+            }
+        }
+        @media (min-width:100px) and (max-width:400px) {
+            .button {
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                display: block;
+            }
+        }
+        @media (min-width:150px) and (max-width:400px) {
+            .card-container {
+                display: flex;
+                flex-direction: column;
+            }
+            img {
+                display: none;
+            }
+        }
+        .card {
+            border-radius: 20px;
+            border-style: dotted;
+            margin: 10px;
+            background-color: #bbe7d0;
+            padding-left: 40px;
+
+        }
+
+        p {
+            font-family: 'Courier New', Courier, monospace;
+            color: rgb(38, 12, 84);
+        }
+
+        .button {
+            display: inline-block;
+            border-style: solid;
+            border-color: rgb(193, 150, 195);
+            border-radius: 20px;
+            background-color: rgb(105, 165, 184);
+            color: rgb(197, 14, 148);
+            padding: 5px;
+            text-decoration: none;
+            font-size: large;
+
+        }
+
+        .header {
+            display: block;
+            background-color: rgb(242, 207, 207);
+            height: 150px;
+            text-align: center;
+
+        }
+
+        h1 {
+            display: block;
+            align-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: xx-large;
+            color: rgb(64, 3, 3);
+        }
+        h2 {
+            color: mediumslateblue;
+        }
+        h3 {
+            color: blueviolet;
+        }
+        li {
+            color: maroon;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="head.jpg" alt="библиотека ИРНИТУ">
+    <section style="margin: 10px;padding-left: 50px">
+        <h1> Моё хобби — чтение книг</h1>
+        <a class="button" href="@Katerina09798">Поговорим о книгах</a>
+    </div>
+    <div class="card-container">
+        <section class="card">
+        <p>Чтение книг вот уже много лет занимает особое место в моей жизни. Это не просто увлекательное хобби, а настоящее путешествие в миры, полные приключений, знаний и вдохновения.
+        </p>
+        <h2>Почему я люблю читать?</h2>
+        <section>
+            <h3>Чтение книг привлекает меня по нескольким причинам:</h3>
+            <ol>
+                <li>Развитие мышления</li>
+                <li>Книги позволяют глубже понимать окружающий мир и расширяют кругозор.</li>
+                <li>Эмоциональное обогащение </li>
+                <li>Проникаясь жизнью героев, я учусь сопереживать и анализировать разные жизненные ситуации</li>
+                <li>Расслабление и отдых</li>
+                <li>Чтение помогает отвлечься от хлопот и забот, восстановить внутренний баланс</li>
+            </ol>
+        </section>
+    </section>
+    <section class="card">
+        <h2>Любимые жанры </h2>
+        <section> 
+            <h3>Я предпочитаю такие жанры, как:</h3>
+            <ul>
+                <li>Художественная литература</li>
+                <li> Научно-популярные книги </li>
+                <li> Детективы</li>
+                <li> Приключения</li>
+                <li>Фантастика</li>
+                <li>Фэнтези </li>
+            </ul>
+            <img src="head.jpg2" alt="библиотека">
+         </section>
+    </section>
+    <section class="card">
+        <h2>Как выбрать интересную книгу?
+        </h2>
+        <section>
+            <h3> Перед тем как начать читать, я руководствуюсь следующими критериями:</h3>
+            <ul>
+                <li>Отзывы читателей и рейтинг книги</li>
+                <li>Авторитет автора или его стиль</li>
+                <li> Тематика, которая мне близка</li>
+                <li>Красочное оформление или интересная аннотация</li>
+            </ul>
+            </p>
+        </section>
+    </section>
+    <section class="card">
+        <h2> Чтение книг в современном мире
+        </h2>
+        <section>
+            <h3>Бумажные книги и электронные
+            </h3>
+            <p>В наше время книги можно читать в разных форматах. Рассмотрим преимущества каждого:</p>
+            <section>
+                <h3>Бумажные книги: </h3>
+                <ul>
+                    <li>Приятно держать в руках, ощущать запах бумаги</li>
+                    <li> Полезно для глаз при длительном чтении </li>
+                    <li>Отлично подходят для коллекционирования </li>
+                </ul>
+            </section>
+            <section>
+                <h3>Электронные книги:</h3>
+                <ul>
+                    <li>Компактность — можно носить целую библиотеку в одном гаджете</li>
+                    <li> Возможность быстро найти нужную книгу</li>
+                    <li> Регулируемые шрифты и подсветка </li>
+                </ul>
+            </section>
+        </section>
+    </section>
+    <section class="card">
+        <h2>Польза от чтения</h2>
+            <h3>Книги способствуют:</h3>
+            <ol>
+                <li>Пополнению словарного запаса</li>
+                <li>Развитию воображения и памяти</li>
+                <li> Формированию собственной точки зрения</li>
+                <li> Улучшению концентрации и усидчивости </li>
+            </ol>
+            <img src="head.jpg3" alt="книги">
+    </section>
+    <section class="card">
+        <h2>Топ 5 моих любимых книг:</h2>
+        <section>
+        <ol> <Li> А зори здесь тихие(Б.Васильев)</Li> <li>Мастер и Маргарита(М.Булгаков)</li> <Li>Война и мир(Л.Тостой)</Li> <li>Повесть о настоящем человеке(Б.Полевой)</li> <li>Дневники вампира(Лиза Джейн)</li></ol>
+        </section>
+        <h2> Заключение </h2>
+        <p> Чтение книг — это не просто способ провести свободное время, а постоянный источник радости, вдохновения и
+            саморазвития. Я рада, что однажды открыла для себя это замечательное хобби!
+        </p>
+    </section>
+</body>
+
+</html>
